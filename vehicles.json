@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "category": "ТТ",
+    "reg_number": "тс123тт",
+    "garage_number": "456",
+    "make": "Ниссан15",
+    "condition": "Исправен",
+    "load_capacity": "10т"
+  },
+  {
+    "id": 2,
+    "category": "Краны",
+    "reg_number": "9ТТТ90",
+    "garage_number": "12",
+    "make": "Кран6",
+    "condition": "Исправен",
+    "load_capacity": "35т"
+  }
+]

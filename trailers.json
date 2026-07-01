@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "vehicle_reg": "тс123тт",
+    "make": "прицеп_5т",
+    "reg_number": "тс456тт",
+    "garage_number": "890",
+    "condition": "Исправен"
+  }
+]
